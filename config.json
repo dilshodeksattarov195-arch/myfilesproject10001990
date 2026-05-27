@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "invoicecelete",
+        "uuid": 15902090,
+        "checksum": "pt77"
+    },
+    "settings": {
+        "retries": 3,
+        "enabled": true,
+        "mode": "production"
+    }
+}
